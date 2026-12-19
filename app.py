@@ -55,7 +55,7 @@ st.markdown("""
 </style>
 
 <div class="royal-header">
-    <div class="college-name">K.T.H.M. COLLEGE</div>
+    <div class="college-name">K.T.H.M. COLLEGE, NASHIK</div>
     <div class="department">DEPARTMENT OF MATHEMATICS</div>
     <hr>
     <div class="event-title">NATIONAL MATHEMATICS DAY</div>
