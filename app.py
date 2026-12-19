@@ -17,8 +17,63 @@ h1,h2,h3,p,label {color:#f5d787 !important;}
 [data-testid="stMetricValue"] {color:#f5d787;}
 [data-testid="stHorizontalBlock"] {gap:6px;}
 </style>''',unsafe_allow_html=True)
-st.markdown('''<div class="royal-header"><h2>K.T.H.M. COLLEGE</h2><p>DEPARTMENT OF MATHEMATICS</p><p>NATIONAL MATHEMATICS DAY</p><p>22 December 2026</p><h1>Math Bingo Challenge</h1><p>Solve • Learn • Win</p></div>''',unsafe_allow_html=True)
+st.markdown("""
+<style>
+.royal-header {
+    padding: 8px 10px !important;
+}
+.royal-header .college-name {
+    font-size: 26px;
+    font-weight: 800;
+    color: #f5d787;
+}
+.royal-header .department {
+    font-size: 15px;
+    font-weight: bold;
+}
+.royal-header .event-title {
+    font-size: 24px;
+    font-weight: 900;
+    color: #f5d787;
+    line-height: 1.2;
+    margin: 4px 0;
+}
+.royal-header .event-date {
+    font-size: 14px;
+    font-weight: bold;
+}
+.royal-header .credits {
+    font-size: 12px;
+    color: #ffffff;
+    line-height: 1.5;
+}
+.royal-header hr {
+    border: none;
+    border-top: 1px solid #d4af37;
+    margin: 5px 0;
+}
+</style>
 
+<div class="royal-header">
+    <div class="college-name">K.T.H.M. COLLEGE</div>
+    <div class="department">DEPARTMENT OF MATHEMATICS</div>
+    <hr>
+    <div class="event-title">NATIONAL MATHEMATICS DAY</div>
+    <div class="event-date">22 DECEMBER 2026</div>
+    <hr>
+    <div class="credits">
+        Under the Guidance of : Prof. Dr. Anjali K. Shinde
+    </div>
+    <div class="credits">
+        Designed by : Atharv P. Shelke &amp; Prathamesh Pote
+    </div>
+</div>
+
+<div style="text-align:center;margin:8px 0;">
+    <h2 style="margin:0;padding:0;">Math Bingo Challenge</h2>
+    <p style="margin:0;padding:0;">Solve • Learn • Win</p>
+</div>
+""", unsafe_allow_html=True)
 def question(level):
     if level == 'Beginner':
         a,b=random.randint(1,9),random.randint(1,9)
