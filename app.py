@@ -8,8 +8,6 @@ st.markdown('''<style>
 .stApp {background: radial-gradient(ellipse at top,#203d65,#071426 75%); color:#f5d787;}
 [data-testid="stHeader"] {background:transparent;}
 h1,h2,h3,p,label {color:#f5d787 !important;}
-.royal-header {text-align:center;border:2px solid #d4af37;border-radius:15px;padding:8px;background:#0b1c35;}
-.royal-header h1,.royal-header h2,.royal-header p {margin:0!important;padding:3px!important;line-height:1.2!important;}
 .stButton button,.stFormSubmitButton button {background:#f5d787!important;border:1px solid #d4af37!important;border-radius:9px;min-height:44px;}
 .stButton button p,.stFormSubmitButton button p {color:black!important;font-weight:bold!important;}
 .stButton button:disabled {background:#176b4d!important;opacity:1!important;}
@@ -20,60 +18,86 @@ h1,h2,h3,p,label {color:#f5d787 !important;}
 st.markdown("""
 <style>
 .royal-header {
-    padding: 8px 10px !important;
+    text-align: center;
+    border: 2px solid #d4af37;
+    border-radius: 15px;
+    padding: 14px !important;
+    background: #08182f;
 }
-.royal-header .college-name {
-    font-size: 26px;
-    font-weight: 800;
+.royal-header .credit-label {
+    color: #e9d7a3;
+    font-size: 14px;
+    margin-top: 8px;
+}
+.royal-header .credit-name {
+    color: #ffffff;
+    font-size: clamp(15px, 3.5vw, 19px);
+    font-weight: 700;
+    line-height: 1.35;
+}
+.royal-header .event-banner {
+    background: transparent;
     color: #f5d787;
+    border-radius: 0;
+    padding: 0;
+    margin-top: 10px;
 }
-.royal-header .department {
-    font-size: 15px;
-    font-weight: bold;
-}
-.royal-header .event-title {
-    font-size: 24px;
+.event-banner .event-title {
+    font-size: clamp(20px, 5vw, 29px);
     font-weight: 900;
     color: #f5d787;
     line-height: 1.2;
-    margin: 4px 0;
 }
-.royal-header .event-date {
-    font-size: 14px;
-    font-weight: bold;
+.event-banner .event-date {
+    font-size: 15px;
+    font-weight: 800;
+    margin-top: 4px;
 }
-.royal-header .credits {
-    font-size: 12px;
-    color: #ffffff;
-    line-height: 1.5;
+.project-heading {
+    text-align: center;
+    margin: 14px 0 0;
 }
+.royal-header h1,
+.royal-header h2,
+.royal-header h3,
+.royal-header p {
+    margin: 0 !important;
+    padding: 3px !important;
+    line-height: 1.2 !important;
+}
+
 .royal-header hr {
-    border: none;
-    border-top: 1px solid #d4af37;
-    margin: 5px 0;
+    margin: 5px 0 !important;
+}
+
+.royal-header h1 {
+    font-size: 24px !important;
+}
+
+.royal-header h2 {
+    font-size: 22px !important;
+}
+
+.royal-header h3 {
+    font-size: 16px !important;
 }
 </style>
-
 <div class="royal-header">
-    <div class="college-name">K.T.H.M. COLLEGE, NASHIK</div>
-    <div class="department">DEPARTMENT OF MATHEMATICS</div>
-    <hr>
-    <div class="event-title">NATIONAL MATHEMATICS DAY</div>
-    <div class="event-date">22 DECEMBER 2026</div>
-    <hr>
-    <div class="credits">
-        Under the Guidance of : Prof. Dr. Anjali K. Shinde
+    <h1>K.T.H.M. COLLEGE</h1>
+    <h3>DEPARTMENT OF MATHEMATICS</h3>
+    <hr style="border-color:#d4af37;">
+    <div class="credit-label">Under the Guidance of</div>
+    <div class="credit-name">Prof. Dr. Anjali K. Shinde</div>
+    <div class="credit-label">Designed by</div>
+    <div class="credit-name">Atharv P. Shelke &amp; Kavita Mandape</div>
+    <div class="event-banner">
+        <div class="event-title">NATIONAL MATHEMATICS DAY</div>
+        <div class="event-date">22 DECEMBER 2026</div>
     </div>
-    <div class="credits">
-        Designed by : Atharv P. Shelke &amp; Prathamesh Pote
-    </div>
-</div>
-
-<div style="text-align:center;margin:8px 0;">
-    <h2 style="margin:0;padding:0;">Math Bingo Challenge</h2>
-    <p style="margin:0;padding:0;">Solve • Learn • Win</p>
 </div>
 """, unsafe_allow_html=True)
+st.markdown('<div class="project-heading"><h1 style="padding:0">Math Bingo Challenge</h1><p>Solve • Learn • Win</p></div>', unsafe_allow_html=True)
+
 def question(level):
     if level == 'Beginner':
         a,b=random.randint(1,9),random.randint(1,9)
